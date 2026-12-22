@@ -1,0 +1,10 @@
+{
+  "format": "fasnova-revoked",
+  "v": 1,
+  "issuedAt": 1797564090080,
+  "ids": [
+    "2c4b633184d5",
+    "7bd059fbb77f"
+  ],
+  "sig": "TlyCoM3s/rONjEGfAJpJYfJuklVoSrgxeGxAHe1sza649L9DwarQ/O6CYdhQ5tDoCPGhrJEDxhVL6BAM0mzQCw=="
+}
