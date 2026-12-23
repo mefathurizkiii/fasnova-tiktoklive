@@ -63,7 +63,7 @@ Lisensi dapat membuka semua menu atau beberapa menu saja. Untuk membeli, buka di
 
 - Data penonton, log, dan backup disimpan di PC Anda. Fasnova tidak memiliki server dan tidak mengirim data penggunaan.
 - Beberapa fitur memakai layanan pihak lain. Contohnya, membaca live memakai TikTok dan Euler Stream, sedangkan pembacaan teks memakai Google atau Microsoft.
-- Daftar lengkapnya ada di aplikasi, di menu **Tentang → Privasi & data**.
+- Daftar lengkapnya ada di [Kebijakan Privasi](PRIVASI.md), dan di aplikasi pada menu **Tentang → Privasi & data**.
 
 ## Pembaruan
 
@@ -76,5 +76,7 @@ Fasnova memeriksa versi baru secara otomatis, tetapi baru mengunduh dan memasang
 - Discord: [Fathurrizki](https://discord.com/users/1568381578617299049)
 
 ---
+
+Pemakaian Fasnova mengikuti [Perjanjian Penggunaan](LICENSE).
 
 Repo ini hanya berisi file rilis, bukan kode sumber. Fasnova tidak berafiliasi dengan TikTok, ByteDance, atau Roblox, dan dapat berhenti berfungsi jika TikTok mengubah sistemnya. Penggunaannya tetap mengikuti aturan TikTok.
